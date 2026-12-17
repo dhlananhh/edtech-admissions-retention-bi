@@ -1,0 +1,41 @@
+createOrReplace
+
+	relationship rel_leads_date
+		fromColumn: fact_leads.created_date
+		toColumn: Dim_Date.Date
+
+	relationship rel_leads_center
+		fromColumn: fact_leads.center_id
+		toColumn: dim_centers.center_id
+
+	relationship rel_leads_course
+		fromColumn: fact_leads.interested_course_id
+		toColumn: dim_courses.course_id
+
+	relationship rel_leads_channel
+		fromColumn: fact_leads.channel_id
+		toColumn: dim_channels.channel_id
+
+	relationship rel_enrollments_date
+		fromColumn: fact_enrollments.enrollment_date
+		toColumn: Dim_Date.Date
+
+	relationship rel_enrollments_center
+		fromColumn: fact_enrollments.center_id
+		toColumn: dim_centers.center_id
+
+	relationship rel_enrollments_course
+		fromColumn: fact_enrollments.course_id
+		toColumn: dim_courses.course_id
+
+	relationship rel_enrollments_class
+		fromColumn: fact_enrollments.class_id
+		toColumn: dim_classes.class_id
+
+	relationship rel_attendance_date
+		fromColumn: fact_attendance.session_date
+		toColumn: Dim_Date.Date
+
+	relationship rel_attendance_enrollment
+		fromColumn: fact_attendance.enrollment_id
+		toColumn: fact_enrollments.enrollment_id

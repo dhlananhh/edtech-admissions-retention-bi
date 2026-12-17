@@ -1,0 +1,57 @@
+createOrReplace
+
+	table _Measures
+		lineageTag: 9a8b7c6d-5e4f-3a2b-1c0d-9e8f7a6b5c4d
+
+		measure 'Net Tuition Revenue' = SUM(fact_enrollments[net_tuition_paid])
+			formatString: "$#,##0"
+
+		measure 'Total Enrollments' = DISTINCTCOUNT(fact_enrollments[enrollment_id])
+			formatString: "#,##0"
+
+		measure 'Total Unique Leads' = DISTINCTCOUNT(fact_leads[lead_id])
+			formatString: "#,##0"
+
+		measure 'Placement Tests Booked' = CALCULATE(DISTINCTCOUNT(fact_leads[lead_id]), fact_leads[booked_placement_test] = 1)
+			formatString: "#,##0"
+
+		measure 'Demo Classes Attended' = CALCULATE(DISTINCTCOUNT(fact_leads[lead_id]), fact_leads[attended_demo_class] = 1)
+			formatString: "#,##0"
+
+		measure 'Lead to Enrollment Rate' = DIVIDE([Total Enrollments], [Total Unique Leads], 0)
+			formatString: 0.0%
+
+		measure 'Total Marketing Spend' = SUM(dim_channels[monthly_spend])
+			formatString: "$#,##0"
+
+		measure CAC = DIVIDE([Total Marketing Spend], [Total Enrollments], 0)
+			formatString: "$#,##0.00"
+
+		measure ROAS = DIVIDE([Net Tuition Revenue], [Total Marketing Spend], 0)
+			formatString: 0.00"x"
+
+		measure 'Average Attendance Rate' = DIVIDE(COUNTROWS(FILTER(fact_attendance, fact_attendance[attendance_status] = "Có mặt (Present)")), COUNTROWS(fact_attendance), 0)
+			formatString: 0.0%
+
+		measure 'Class Utilization Rate' = DIVIDE([Total Enrollments], DISTINCTCOUNT(fact_enrollments[class_id]) * 16, 0)
+			formatString: 0.0%
+
+		measure 'At-Risk Students' = COUNTROWS(FILTER(VALUES(fact_attendance[enrollment_id]), CALCULATE(DIVIDE(COUNTROWS(FILTER(fact_attendance, fact_attendance[attendance_status] = "Có mặt (Present)")), COUNTROWS(fact_attendance), 0)) < 0.75))
+			formatString: "#,##0"
+
+		measure 'Student Renewal Rate' = DIVIDE(CALCULATE(DISTINCTCOUNT(fact_enrollments[enrollment_id]), fact_enrollments[is_renewed_next_course] = 1), [Total Enrollments], 0)
+			formatString: 0.0%
+
+		measure 'Active Classes' = DISTINCTCOUNT(fact_enrollments[class_id])
+			formatString: "#,##0"
+
+		column Value
+			isHidden
+			formatString: 0
+			summarizeBy: sum
+			isNameInferred
+			sourceColumn: [Value]
+
+		partition _Measures = calculated
+			mode: import
+			source = {0}
