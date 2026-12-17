@@ -1,0 +1,101 @@
+﻿class_id,class_code,center_id,course_id,teacher_type,schedule_slot,max_capacity,start_date,end_date,class_status
+CLS-0001,Q1-JS-K01,CTR-Q1,CRS-JS,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-01-15,2026-04-09,Đã kết thúc
+CLS-0002,Q1-JS-K02,CTR-Q1,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-04-01,2026-06-24,Đã kết thúc
+CLS-0003,Q1-JS-K03,CTR-Q1,CRS-JS,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-06-07,2026-08-30,Đã kết thúc
+CLS-0004,Q1-JS-K04,CTR-Q1,CRS-JS,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),16,2026-08-28,2026-11-20,Đã kết thúc
+CLS-0005,Q1-SJ-K01,CTR-Q1,CRS-SJ,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-01-05,2026-04-13,Đã kết thúc
+CLS-0006,Q1-SJ-K02,CTR-Q1,CRS-SJ,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-03-24,2026-06-30,Đã kết thúc
+CLS-0007,Q1-SJ-K03,CTR-Q1,CRS-SJ,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),16,2026-06-12,2026-09-18,Đã kết thúc
+CLS-0008,Q1-SJ-K04,CTR-Q1,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),16,2026-08-21,2026-11-27,Đã kết thúc
+CLS-0009,Q1-ST-K01,CTR-Q1,CRS-ST,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-01-17,2026-04-25,Đã kết thúc
+CLS-0010,Q1-ST-K02,CTR-Q1,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),16,2026-04-01,2026-07-08,Đã kết thúc
+CLS-0011,Q1-ST-K03,CTR-Q1,CRS-ST,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-06-08,2026-09-14,Đã kết thúc
+CLS-0012,Q1-ST-K04,CTR-Q1,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-08-30,2026-12-06,Đang học
+CLS-0013,Q1-IE-K01,CTR-Q1,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),14,2026-01-06,2026-04-28,Đã kết thúc
+CLS-0014,Q1-IE-K02,CTR-Q1,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),14,2026-03-26,2026-07-16,Đã kết thúc
+CLS-0015,Q1-IE-K03,CTR-Q1,CRS-IE,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),14,2026-06-16,2026-10-06,Đã kết thúc
+CLS-0016,Q1-IE-K04,CTR-Q1,CRS-IE,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),14,2026-08-26,2026-12-16,Đang học
+CLS-0017,Q1-GC-K01,CTR-Q1,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),16,2026-01-06,2026-03-17,Đã kết thúc
+CLS-0018,Q1-GC-K02,CTR-Q1,CRS-GC,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-03-30,2026-06-08,Đã kết thúc
+CLS-0019,Q1-GC-K03,CTR-Q1,CRS-GC,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-06-04,2026-08-13,Đã kết thúc
+CLS-0020,Q1-GC-K04,CTR-Q1,CRS-GC,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-08-19,2026-10-28,Đã kết thúc
+CLS-0021,GV-JS-K01,CTR-GV,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-01-11,2026-04-05,Đã kết thúc
+CLS-0022,GV-JS-K02,CTR-GV,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-03-31,2026-06-23,Đã kết thúc
+CLS-0023,GV-JS-K03,CTR-GV,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-06-09,2026-09-01,Đã kết thúc
+CLS-0024,GV-JS-K04,CTR-GV,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-08-28,2026-11-20,Đã kết thúc
+CLS-0025,GV-SJ-K01,CTR-GV,CRS-SJ,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-01-14,2026-04-22,Đã kết thúc
+CLS-0026,GV-SJ-K02,CTR-GV,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-03-23,2026-06-29,Đã kết thúc
+CLS-0027,GV-SJ-K03,CTR-GV,CRS-SJ,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-06-08,2026-09-14,Đã kết thúc
+CLS-0028,GV-SJ-K04,CTR-GV,CRS-SJ,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-08-31,2026-12-07,Đang học
+CLS-0029,GV-ST-K01,CTR-GV,CRS-ST,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-01-18,2026-04-26,Đã kết thúc
+CLS-0030,GV-ST-K02,CTR-GV,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-03-27,2026-07-03,Đã kết thúc
+CLS-0031,GV-ST-K03,CTR-GV,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-06-07,2026-09-13,Đã kết thúc
+CLS-0032,GV-ST-K04,CTR-GV,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-08-28,2026-12-04,Đang học
+CLS-0033,GV-IE-K01,CTR-GV,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),14,2026-01-19,2026-05-11,Đã kết thúc
+CLS-0034,GV-IE-K02,CTR-GV,CRS-IE,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),14,2026-03-25,2026-07-15,Đã kết thúc
+CLS-0035,GV-IE-K03,CTR-GV,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),14,2026-06-15,2026-10-05,Đã kết thúc
+CLS-0036,GV-IE-K04,CTR-GV,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),14,2026-09-01,2026-12-22,Đang học
+CLS-0037,GV-GC-K01,CTR-GV,CRS-GC,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),16,2026-01-08,2026-03-19,Đã kết thúc
+CLS-0038,GV-GC-K02,CTR-GV,CRS-GC,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-03-22,2026-05-31,Đã kết thúc
+CLS-0039,GV-GC-K03,CTR-GV,CRS-GC,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),16,2026-06-06,2026-08-15,Đã kết thúc
+CLS-0040,GV-GC-K04,CTR-GV,CRS-GC,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),16,2026-08-27,2026-11-05,Đã kết thúc
+CLS-0041,Q7-JS-K01,CTR-Q7,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),16,2026-01-11,2026-04-05,Đã kết thúc
+CLS-0042,Q7-JS-K02,CTR-Q7,CRS-JS,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-03-29,2026-06-21,Đã kết thúc
+CLS-0043,Q7-JS-K03,CTR-Q7,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),16,2026-06-14,2026-09-06,Đã kết thúc
+CLS-0044,Q7-JS-K04,CTR-Q7,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-08-19,2026-11-11,Đã kết thúc
+CLS-0045,Q7-SJ-K01,CTR-Q7,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-01-07,2026-04-15,Đã kết thúc
+CLS-0046,Q7-SJ-K02,CTR-Q7,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-04-01,2026-07-08,Đã kết thúc
+CLS-0047,Q7-SJ-K03,CTR-Q7,CRS-SJ,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-06-12,2026-09-18,Đã kết thúc
+CLS-0048,Q7-SJ-K04,CTR-Q7,CRS-SJ,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-08-31,2026-12-07,Đang học
+CLS-0049,Q7-ST-K01,CTR-Q7,CRS-ST,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-01-10,2026-04-18,Đã kết thúc
+CLS-0050,Q7-ST-K02,CTR-Q7,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-03-30,2026-07-06,Đã kết thúc
+CLS-0051,Q7-ST-K03,CTR-Q7,CRS-ST,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-06-04,2026-09-10,Đã kết thúc
+CLS-0052,Q7-ST-K04,CTR-Q7,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-09-01,2026-12-08,Đang học
+CLS-0053,Q7-IE-K01,CTR-Q7,CRS-IE,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),14,2026-01-05,2026-04-27,Đã kết thúc
+CLS-0054,Q7-IE-K02,CTR-Q7,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),14,2026-03-22,2026-07-12,Đã kết thúc
+CLS-0055,Q7-IE-K03,CTR-Q7,CRS-IE,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),14,2026-06-16,2026-10-06,Đã kết thúc
+CLS-0056,Q7-IE-K04,CTR-Q7,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),14,2026-08-28,2026-12-18,Đang học
+CLS-0057,Q7-GC-K01,CTR-Q7,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-01-09,2026-03-20,Đã kết thúc
+CLS-0058,Q7-GC-K02,CTR-Q7,CRS-GC,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-04-04,2026-06-13,Đã kết thúc
+CLS-0059,Q7-GC-K03,CTR-Q7,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-06-10,2026-08-19,Đã kết thúc
+CLS-0060,Q7-GC-K04,CTR-Q7,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-09-01,2026-11-10,Đã kết thúc
+CLS-0061,TD-JS-K01,CTR-TD,CRS-JS,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-01-08,2026-04-02,Đã kết thúc
+CLS-0062,TD-JS-K02,CTR-TD,CRS-JS,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-03-26,2026-06-18,Đã kết thúc
+CLS-0063,TD-JS-K03,CTR-TD,CRS-JS,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-06-13,2026-09-05,Đã kết thúc
+CLS-0064,TD-JS-K04,CTR-TD,CRS-JS,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-08-19,2026-11-11,Đã kết thúc
+CLS-0065,TD-SJ-K01,CTR-TD,CRS-SJ,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-01-06,2026-04-14,Đã kết thúc
+CLS-0066,TD-SJ-K02,CTR-TD,CRS-SJ,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-03-22,2026-06-28,Đã kết thúc
+CLS-0067,TD-SJ-K03,CTR-TD,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-06-14,2026-09-20,Đã kết thúc
+CLS-0068,TD-SJ-K04,CTR-TD,CRS-SJ,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),16,2026-08-26,2026-12-02,Đang học
+CLS-0069,TD-ST-K01,CTR-TD,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-01-08,2026-04-16,Đã kết thúc
+CLS-0070,TD-ST-K02,CTR-TD,CRS-ST,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-03-24,2026-06-30,Đã kết thúc
+CLS-0071,TD-ST-K03,CTR-TD,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),16,2026-06-14,2026-09-20,Đã kết thúc
+CLS-0072,TD-ST-K04,CTR-TD,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-08-24,2026-11-30,Đã kết thúc
+CLS-0073,TD-IE-K01,CTR-TD,CRS-IE,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),14,2026-01-18,2026-05-10,Đã kết thúc
+CLS-0074,TD-IE-K02,CTR-TD,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),14,2026-03-21,2026-07-11,Đã kết thúc
+CLS-0075,TD-IE-K03,CTR-TD,CRS-IE,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),14,2026-06-16,2026-10-06,Đã kết thúc
+CLS-0076,TD-IE-K04,CTR-TD,CRS-IE,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),14,2026-08-21,2026-12-11,Đang học
+CLS-0077,TD-GC-K01,CTR-TD,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-01-07,2026-03-18,Đã kết thúc
+CLS-0078,TD-GC-K02,CTR-TD,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-03-25,2026-06-03,Đã kết thúc
+CLS-0079,TD-GC-K03,CTR-TD,CRS-GC,100% Giáo viên Nước ngoài,T7-CN (14:00-16:00),16,2026-06-17,2026-08-26,Đã kết thúc
+CLS-0080,TD-GC-K04,CTR-TD,CRS-GC,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-08-30,2026-11-08,Đã kết thúc
+CLS-0081,TB-JS-K01,CTR-TB,CRS-JS,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-01-15,2026-04-09,Đã kết thúc
+CLS-0082,TB-JS-K02,CTR-TB,CRS-JS,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-04-04,2026-06-27,Đã kết thúc
+CLS-0083,TB-JS-K03,CTR-TB,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-06-10,2026-09-02,Đã kết thúc
+CLS-0084,TB-JS-K04,CTR-TB,CRS-JS,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-08-21,2026-11-13,Đã kết thúc
+CLS-0085,TB-SJ-K01,CTR-TB,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-01-07,2026-04-15,Đã kết thúc
+CLS-0086,TB-SJ-K02,CTR-TB,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-03-27,2026-07-03,Đã kết thúc
+CLS-0087,TB-SJ-K03,CTR-TB,CRS-SJ,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-06-08,2026-09-14,Đã kết thúc
+CLS-0088,TB-SJ-K04,CTR-TB,CRS-SJ,100% Giáo viên Nước ngoài,T7-CN (09:00-11:00),16,2026-08-20,2026-11-26,Đã kết thúc
+CLS-0089,TB-ST-K01,CTR-TB,CRS-ST,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-01-08,2026-04-16,Đã kết thúc
+CLS-0090,TB-ST-K02,CTR-TB,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T2-T4 (18:00-19:30),16,2026-04-01,2026-07-08,Đã kết thúc
+CLS-0091,TB-ST-K03,CTR-TB,CRS-ST,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-06-04,2026-09-10,Đã kết thúc
+CLS-0092,TB-ST-K04,CTR-TB,CRS-ST,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),16,2026-08-18,2026-11-24,Đã kết thúc
+CLS-0093,TB-IE-K01,CTR-TB,CRS-IE,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),14,2026-01-06,2026-04-28,Đã kết thúc
+CLS-0094,TB-IE-K02,CTR-TB,CRS-IE,100% Giáo viên Nước ngoài,T3-T5 (18:00-19:30),14,2026-03-27,2026-07-17,Đã kết thúc
+CLS-0095,TB-IE-K03,CTR-TB,CRS-IE,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),14,2026-06-13,2026-10-03,Đã kết thúc
+CLS-0096,TB-IE-K04,CTR-TB,CRS-IE,Giáo viên Nước ngoài & Việt Nam,T7-CN (09:00-11:00),14,2026-08-24,2026-12-14,Đang học
+CLS-0097,TB-GC-K01,CTR-TB,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-01-08,2026-03-19,Đã kết thúc
+CLS-0098,TB-GC-K02,CTR-TB,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T3-T5 (18:00-19:30),16,2026-03-25,2026-06-03,Đã kết thúc
+CLS-0099,TB-GC-K03,CTR-TB,CRS-GC,Giáo viên Nước ngoài & Việt Nam,T7-CN (14:00-16:00),16,2026-06-14,2026-08-23,Đã kết thúc
+CLS-0100,TB-GC-K04,CTR-TB,CRS-GC,100% Giáo viên Nước ngoài,T2-T4 (18:00-19:30),16,2026-08-23,2026-11-01,Đã kết thúc
