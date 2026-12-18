@@ -98,7 +98,7 @@ The semantic model follows Star Schema best practices with single-direction (`1:
 
 ## 6. End-User Documentation (Bilingual EN / VI)
 To empower non-technical center managers and academic coordinators to self-serve insights without ad-hoc data requests, this repository includes a concise bilingual user manual and KPI dictionary:
-* [Download Bilingual Power BI Report User Guide (PDF)](EdTech_PowerBI_Bilingual_User_Guide.docx)
+* [Download Bilingual Power BI Report User Guide](EdTech_PowerBI_Bilingual_User_Guide.docx)
 
 ---
 
